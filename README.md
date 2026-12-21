@@ -24,7 +24,7 @@ ASTRONOT runs 100% locally using Python's built-in libraries (`json`, `re`, `dif
 ---
 
 ## Download for Mac (`.dmg`)
-1. Go to the **[Releases](https://github.com)** page on the right side of this repository and download **`ASTRONOT.dmg`**.
+1. Go to the **[Releases](https://github.com/WeirdBananas/Astronot/releases)** page on the right side of this repository and download **`ASTRONOT.dmg`**.
 2. Double-click **`ASTRONOT.dmg`** and drag **ASTRONOT** into your **Applications** folder.
 3. **First-time launch (macOS Security):**
    * Because this app is indie-built without a paid Apple Developer certificate, macOS will show an *"ASTRONOT Not Opened"* warning the first time.
