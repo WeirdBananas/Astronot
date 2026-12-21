@@ -30,13 +30,3 @@ ASTRONOT runs 100% locally using Python's built-in libraries (`json`, `re`, `dif
    * Because this app is indie-built without a paid Apple Developer certificate, macOS will show an *"ASTRONOT Not Opened"* warning the first time.
    * Click **Done** (do **not** click *Move to Trash*).
    * Open **System Settings → Privacy & Security**, scroll down to **Security**, and click **Open Anyway** next to *"ASTRONOT was blocked"*.
-
----
-
-## Run from Python Source
-If you want to inspect the code, add new Q&A pairs to `brain.json`, or run it on Windows/Linux/Mac:
-
-1. Download or clone this repository:
-   ```bash
-   git clone https://github.com
-   cd Astronot
