@@ -18,3 +18,4 @@ hi I am the creator of this code and I just love it. this is one of my first goo
 2. then open it and view the file move it to the applications and then click it from there and and it will block it from opening
 3. got to 'settings/privacy&security' at the bottom will be a small banner saying that is was blocked then alow it and open that app and click open anyway!
 
+<meta name="google-site-verification" content="600AJp2sbVpgAKAPJGGfTTmu-V0wDNFe2u9SsMgehak" />
