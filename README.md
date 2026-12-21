@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="" alt="ASTRONOT Logo" width="160" />
+  <img src="logo.png" alt="ASTRONOT Logo" width="160" />
 </p>
 
 <h1 align="center">ASTRONOT</h1>
