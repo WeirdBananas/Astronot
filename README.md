@@ -11,7 +11,7 @@
 ---
 
 ## About
-Hi! I am the creator of **ASTRONOT**. I am 10 years old and wanted to build my own fast, lightweight AI assistant from scratch in Python—so here it is!
+Hi! I am the creator of **ASTRONOT**. I wanted to build my own fast, lightweight AI assistant from scratch in Python—so here it is!
 
 ASTRONOT runs 100% locally using Python's built-in libraries (`json`, `re`, `difflib`, `random`, and `tkinter`) with zero heavy dependencies or internet connection required.
 
